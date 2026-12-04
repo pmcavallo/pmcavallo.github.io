@@ -1,1 +1,1 @@
-Week 2026-11-21–2026-11-27: Views 1 (avg 0.14/day), Uniques 1; Clones 58 (avg 8.29/day), Uniques 43
+Week 2026-11-28–2026-12-04: Views 0 (avg 0.0/day), Uniques 0; Clones 73 (avg 10.43/day), Uniques 44
