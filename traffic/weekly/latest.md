@@ -1,7 +1,7 @@
-### GitHub Weekly Traffic (2026-11-28 to 2026-12-04)
+### GitHub Weekly Traffic (2026-12-05 to 2026-12-11)
 - Views: **0** (avg **0.0/day**)  |  Uniques (sum of daily): **0**
-- Clones: **73** (avg **10.43/day**)  |  Uniques (sum of daily): **44**
+- Clones: **50** (avg **7.14/day**)  |  Uniques (sum of daily): **27**
 **Top referrers**:
   - (no data)
 **Top paths**:
-  - `/pmcavallo/pmcavallo.github.io/blob/master/_config.yml` — 1 (uniq 1)
+  - (no data)
