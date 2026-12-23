@@ -287,3 +287,29 @@ footer {
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
 @import "highlights";
 @import "svg-icons";
+
+
+/* Tables in posts and pages */
+.entry table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.entry th,
+.entry td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  vertical-align: top;
+}
+.entry th {
+  font-weight: bold;
+  border-bottom: 2px solid #bbb;
+}
+@media screen and (max-width: 640px) {
+  .entry table { font-size: 14px; }
+  .entry th,
+  .entry td { padding: 6px 8px; }
+}
