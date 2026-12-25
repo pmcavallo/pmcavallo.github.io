@@ -1,0 +1,79 @@
+{
+  "repo": "pmcavallo.github.io",
+  "week_start": "2026-12-19",
+  "week_end": "2026-12-25",
+  "generated_at_utc": "2026-12-25T18:38:57Z",
+  "views_count": 15,
+  "views_uniques": 2,
+  "clones_count": 105,
+  "clones_uniques": 59,
+  "top_paths": [
+    {
+      "path": "/pmcavallo/pmcavallo.github.io/tree/master/_posts",
+      "title": "/tree/master/_posts",
+      "count": 7,
+      "uniques": 1
+    },
+    {
+      "path": "/pmcavallo/pmcavallo.github.io",
+      "title": "Overview",
+      "count": 5,
+      "uniques": 1
+    },
+    {
+      "path": "/pmcavallo/pmcavallo.github.io/blob/master/_config.yml",
+      "title": "/blob/master/_config.yml",
+      "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/pmcavallo/pmcavallo.github.io/blob/master/style.scss",
+      "title": "/blob/master/style.scss",
+      "count": 3,
+      "uniques": 1
+    },
+    {
+      "path": "/pmcavallo/pmcavallo.github.io/upload/master/_posts",
+      "title": "/upload/master/_posts",
+      "count": 3,
+      "uniques": 1
+    },
+    {
+      "path": "/pmcavallo/pmcavallo.github.io/blob/master/_posts/2026-10-22-accountability-harness.md",
+      "title": "/blob/master/_posts/2026-10-22-accountability-harness.md",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/pmcavallo/pmcavallo.github.io/tree/master",
+      "title": "/tree/master",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/pmcavallo/pmcavallo.github.io/upload",
+      "title": "/upload",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/pmcavallo/pmcavallo.github.io/blob/master/_posts/2026-12-15-traced-not-trusted.md",
+      "title": "/blob/master/_posts/2026-12-15-traced-not-trusted.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/pmcavallo/pmcavallo.github.io/blob/master/_posts/2026-12-17-underwritten.md",
+      "title": "/blob/master/_posts/2026-12-17-underwritten.md",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "top_referrers": [
+    {
+      "referrer": "github.com",
+      "count": 3,
+      "uniques": 1
+    }
+  ]
+}
